@@ -1,0 +1,56 @@
+{
+  "id": "/app",
+  "name": "Casa de São Bento",
+  "short_name": "São Bento",
+  "description": "Orações diárias, Caminhos de sete dias e uma Regra de Vida inspirada na espiritualidade beneditina.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f7f2e7",
+  "theme_color": "#0a0a08",
+  "orientation": "any",
+  "categories": ["lifestyle", "education"],
+  "icons": [
+    {
+      "src": "/icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Oração de hoje",
+      "short_name": "Hoje",
+      "url": "/app/rotina",
+      "icons": [
+        {
+          "src": "/icons/app-icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Caminhos",
+      "short_name": "Caminhos",
+      "url": "/app/caminhos",
+      "icons": [
+        {
+          "src": "/icons/app-icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

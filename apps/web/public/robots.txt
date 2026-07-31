@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /app/
+Disallow: /onboarding
+Disallow: /entrar
+Disallow: /cadastro
+Disallow: /recuperar
+Disallow: /redefinir-senha

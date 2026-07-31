@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Casa de São Bento</title>
+  <rect width="512" height="512" rx="112" fill="#0a0a08"/>
+  <circle cx="256" cy="256" r="184" fill="#161512" stroke="#c5a052" stroke-width="8"/>
+  <path d="M142 394V238c0-88 51-146 114-146s114 58 114 146v156" fill="none" stroke="#d5b46b" stroke-width="12" opacity=".5"/>
+  <path d="M256 142v224M194 228h124" fill="none" stroke="#d5b46b" stroke-width="24" stroke-linecap="round"/>
+  <path d="M178 394h156" fill="none" stroke="#d5b46b" stroke-width="12" stroke-linecap="round" opacity=".82"/>
+</svg>

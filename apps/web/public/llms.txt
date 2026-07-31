@@ -1,0 +1,16 @@
+## Pages
+- [— Casa de São Bento](/pathdetail): No description available
+- [Biblioteca — Casa de São Bento](/library): Orações, e-books, áudios e vídeos para cultivar uma vida interior constante.
+- [Caminhos — Casa de São Bento](/paths): Caminhos de sete dias para construir uma vida de oração com constância.
+- [Casa de São Bento — oração e constância para cada dia](/landing): Caminhos de sete dias, Regra de Vida e uma Biblioteca em crescimento para apoiar sua rotina pessoal de oração.
+- [Configurações — Casa de São Bento](/settings): Gerencie sua conta, privacidade, assinatura e preferências de leitura.
+- [Entrar — Casa de São Bento](/authpages): Acesse sua conta na Casa de São Bento.
+- [Favoritos — Casa de São Bento](/favorites): Seus conteúdos, Caminhos e orações guardados na Casa de São Bento.
+- [Início — Casa de São Bento](/dashboard): Sua oração de hoje e sua Regra de Vida na Casa de São Bento.
+- [Minhas intenções — Casa de São Bento](/intentions): Registre e acompanhe suas intenções de oração com privacidade.
+- [Oração de hoje — Casa de São Bento](/routine): No description available
+- [Página não encontrada — Casa de São Bento](/notfound): A página solicitada não foi encontrada.
+- [Perfil — Casa de São Bento](/simplepages): Revise seu nome, preferências espirituais e situação de acesso.
+- [Personalize sua Regra — Casa de São Bento](/onboarding): Configure sua primeira Regra de Vida e receba um Caminho de oração.
+- [Progresso — Casa de São Bento](/progress): Acompanhe sua constância na oração.
+- [Regra de Vida — Casa de São Bento](/liferule): Organize uma prática de oração simples, possível e constante.
